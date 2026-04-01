@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulado Fisioterapia — Concursos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="brand__icon" aria-hidden="true">◎</span>
+        <div>
+          <h1>Simulado Fisioterapia</h1>
+          <p class="tagline">Padrão IBGP · 40 questões · 100 pontos</p>
+        </div>
+      </div>
+      <div class="header__meta" id="headerMeta" hidden>
+        <span class="pill" id="pillBlock">—</span>
+        <span class="score" id="scoreLive">Acertos: 0</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Tela inicial -->
+      <section class="panel panel--hero" id="screenStart">
+        <h2>Modo prova</h2>
+        <p class="lead">
+          Banco no estilo <strong>prefeituras</strong> e bancas <strong>IBGP, FGV e VUNESP</strong> para Fisioterapia (simulação educativa).
+          Uma questão por vez; sem gabarito antes de responder. Cada questão vale <strong>2,5 pontos</strong> (total 100).
+          Aprovação: <strong>mínimo 50 pontos</strong> e <strong>pelo menos um acerto em cada matéria</strong> (não zerar disciplina).
+          Ao finalizar: <strong>resumo do que melhorar</strong>, nota por matéria e botão para <strong>nova prova</strong> (nova ordem).
+        </p>
+        <ul class="blocks-list">
+          <li>Português <strong>10</strong></li>
+          <li>Raciocínio lógico <strong>10</strong></li>
+          <li>Informática <strong>5</strong></li>
+          <li>Conhecimentos gerais <strong>5</strong></li>
+          <li>Fisioterapia <strong>10</strong></li>
+        </ul>
+        <button type="button" class="btn btn--primary btn--lg" id="btnStart">Iniciar prova</button>
+      </section>
+
+      <!-- Prova em andamento -->
+      <section class="panel panel--exam" id="screenExam" hidden>
+        <div class="progress-wrap">
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progressBar"></div>
+        </div>
+        <p class="q-index" id="qIndex">Questão 1 de 40</p>
+
+        <article class="question-card">
+          <p class="question-text" id="questionText"></p>
+          <div class="options" id="optionsRoot" role="group" aria-label="Alternativas"></div>
+        </article>
+
+        <div class="actions">
+          <button type="button" class="btn btn--primary" id="btnConfirm" disabled>Confirmar resposta</button>
+        </div>
+
+        <div class="feedback" id="feedback" hidden>
+          <div class="feedback__verdict" id="feedbackVerdict"></div>
+          <p class="feedback__gabarito"><strong>Gabarito:</strong> <span id="feedbackLetter"></span></p>
+          <div class="feedback__body">
+            <h3>Comentário da banca</h3>
+            <p id="feedbackExplain"></p>
+            <h3>Por que as outras estão erradas</h3>
+            <ul class="why-wrong" id="feedbackWhy"></ul>
+            <h3>Mini aula</h3>
+            <p id="feedbackMini"></p>
+          </div>
+          <button type="button" class="btn btn--primary" id="btnNext">Próxima questão</button>
+        </div>
+      </section>
+
+      <!-- Resultado final -->
+      <section class="panel panel--result" id="screenResult" hidden>
+        <h2>Prova encerrada</h2>
+        <p class="result-big" id="resultPercent"></p>
+        <p class="result-sub" id="resultHits"></p>
+
+        <h3>Desempenho por matéria</h3>
+        <div class="subject-grid" id="subjectGrid"></div>
+
+        <h3>Resumo — onde você deve melhorar</h3>
+        <div class="improve-box" id="improveSummary"></div>
+
+        <h3>Pontos a reforçar</h3>
+        <ul class="weak-list" id="weakList"></ul>
+
+        <h3>Plano de estudo sugerido</h3>
+        <div class="plan" id="studyPlan"></div>
+
+        <div class="result-actions">
+          <button type="button" class="btn btn--primary btn--lg" id="btnNewExam">Nova prova (nova ordem)</button>
+          <button type="button" class="btn btn--ghost" id="btnRestart">Mesma ordem do caderno</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Questões no estilo prefeituras e bancas (IBGP, FGV, VUNESP) · simulação educativa</small>
+    </footer>
+  </div>
+  <script src="questions.js"></script>
+  <script src="questions2.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
