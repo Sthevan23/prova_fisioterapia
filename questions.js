@@ -1,11 +1,12 @@
 /**
  * Parte 1 — Português (questões 1–10).
- * Enunciados inspirados no padrão de prefeituras e bancas como IBGP, FGV e VUNESP (simulação educativa).
+ * Temas rótulados com `topic` para cruzar com editais amplos (gramática + interpretação + textualidade).
  */
 window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Colocação pronominal",
     text: "Em provas de Prefeitura para Fisioterapeuta, a banca cobra com frequência a norma-padrão. Assinale a alternativa em que a **colocação pronominal** está correta.",
     options: {
       A: "Entregou-me o relatório o mais breve possível.",
@@ -27,6 +28,7 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Regência verbal e transitividade",
     text: "Texto de relatório da Secretaria Municipal de Saúde: “O profissional **realizou** o atendimento e **deu** entrada no prontuário eletrônico.” Quanto à **regência verbal**, os verbos destacados são, respectivamente:",
     options: {
       A: "transitivo direto e transitivo direto.",
@@ -48,6 +50,7 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Pontuação (vírgula)",
     text: "Concurso público — Português. Assinale a **única** frase em que o uso da **vírgula** está de acordo com a norma culta.",
     options: {
       A: "O paciente, que tinha dor referida, foi encaminhado.",
@@ -69,6 +72,7 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Estrutura do período (oração adverbial)",
     text: "Em “Caso haja intercorrência, suspende-se o exercício”, “Caso haja intercorrência” classifica-se como oração:",
     options: {
       A: "subordinada substantiva.",
@@ -89,6 +93,7 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Concordância verbal (verbo impessoal)",
     text: "Assinale a frase com erro de concordância verbal na norma culta.",
     options: {
       A: "Fazem dois anos que ele foi operado.",
@@ -110,27 +115,29 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
-    text: "“Muita gente **vieram** ao mutirão de saúde.” A correção culta é:",
+    topic: "Figuras de linguagem e interpretação",
+    text: "Leia: “O agendamento virou um **labirinto** burocrático.” No contexto, a palavra **labirinto** funciona principalmente como:",
     options: {
-      A: "Muita gente veio ao mutirão de saúde.",
-      B: "Muitas gentes vieram ao mutirão de saúde.",
-      C: "Muita gente vieram ao mutirão de saúde.",
-      D: "As gentes veio ao mutirão de saúde.",
+      A: "metáfora (imagem por analogia, sem conector explícito).",
+      B: "metonímia (troca por contiguidade).",
+      C: "hipérbole (exagero numérico mensurável).",
+      D: "eufemismo (atenuação de termo desagradável).",
     },
     correct: "A",
     explanation:
-      "“Gente” é coletivo com sentido singular; o verbo concorda no singular: “muita gente veio”.",
+      "Compara implicitamente o processo a um labirinto — analogia típica de metáfora.",
     whyWrong: {
-      B: "“Gentes” em plural com esse sentido é forçado e não corrige o enunciado pedido.",
-      C: "Mantém o erro de plural com “gente”.",
-      D: "Concordância nominal e verbal incorretas.",
+      B: "Não há troca por contiguidade (ex.: “Brasília decidiu”).",
+      C: "O exagero aqui é qualitativo, não o foco clássico de hipérbole objetiva.",
+      D: "Não suaviza termo tabu ou constrangedor.",
     },
     miniAula:
-      "Coletivos: parte do sujeito, mais de um, nenhum, quem — revise concordância com núcleo e sentido.",
+      "Figuras: metáfora, metonímia, comparação, personificação, ironia — identifique o mecanismo semântico.",
   },
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Variação linguística e protocolo (3ª pessoa de tratamento)",
     text: "Com tratamento “Vossa Senhoria”, assinale a frase mais adequada ao protocolo administrativo:",
     options: {
       A: "Vossa Senhoria trouxe o exame?",
@@ -152,6 +159,7 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Concordância e pronomes anafóricos",
     text: "O fisioterapeuta e o médico elaboraram o fluxo, mas ninguém o divulgou. Está correto?",
     options: {
       A: "Não; deveria ser “elaborou” e “a divulgou”.",
@@ -173,27 +181,29 @@ window.PROVA_QUESTIONS = [
   {
     block: "portugues",
     blockLabel: "Português",
-    text: "Separação silábica correta (padrão de concurso):",
+    topic: "Crase (uso obrigatório)",
+    text: "Assinale a frase em que a **crase** é **obrigatória** na norma culta.",
     options: {
-      A: "ca-ex-ia",
-      B: "psi-co-mo-tri-cas",
-      C: "ab-du-to",
-      D: "subs-tan-cial",
+      A: "Remetemo-nos a portaria publicada ontem.",
+      B: "Remetemo-nos à portaria publicada ontem.",
+      C: "Compareceu a tempo ao plantão sem atraso.",
+      D: "Fomos a pé até a unidade básica.",
     },
-    correct: "C",
+    correct: "B",
     explanation:
-      "Hiato em “abduto”: ab-du-to. As demais costumam ser armadilhas conforme prefixo e ditongo.",
+      "“Remeter-se a” + artigo feminino “a portaria” → fusão **à** (preposição + artigo).",
     whyWrong: {
-      A: "Corte inadequado ao termo médico usual.",
-      B: "Divisão do prefixo grego segue outro padrão.",
-      D: "“Substancial/substância” segmentam de forma diferente nas bancas.",
+      A: "Falta a crase antes de substantivo feminino regido por “a” com artigo.",
+      C: "“A tempo” e “ao plantão” não exigem crase nesses contextos usuais.",
+      D: "“A pé” é locução fixa sem crase; a frase não ilustra o caso a + a da alternativa correta.",
     },
     miniAula:
-      "Consulte regras de ditongo, hiato e grupos consonantais.",
+      "Crase = a + a / a + as → à / às. Teste: substitua por “ao” masculino para ver se existe artigo: “à escola” (a + a).",
   },
   {
     block: "portugues",
     blockLabel: "Português",
+    topic: "Oração reduzida e período composto",
     text: "“Embora cansado, o paciente caminhou.” “Embora cansado” é:",
     options: {
       A: "oração adverbial concessiva reduzida de particípio.",

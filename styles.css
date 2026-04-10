@@ -149,6 +149,48 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.edital-details {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  background: var(--surface2);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.edital-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+  list-style-position: outside;
+}
+
+.edital-details__body {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.edital-details__note {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.edital-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  line-height: 1.5;
+}
+
+.edital-list li {
+  padding-left: 0.25rem;
+}
+
 .btn {
   font-family: inherit;
   font-size: 0.95rem;
@@ -224,8 +266,19 @@ body {
 .question-text {
   font-family: var(--font-serif);
   font-size: 1.05rem;
-  margin: 0 0 1.25rem;
+  margin: 0 0 0.5rem;
   line-height: 1.65;
+}
+
+.question-topic {
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  color: var(--warn);
+  line-height: 1.45;
+  padding: 0.45rem 0.65rem;
+  background: rgba(230, 192, 123, 0.1);
+  border-radius: 8px;
+  border-left: 3px solid var(--warn);
 }
 
 .options {

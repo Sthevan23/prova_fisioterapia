@@ -42,6 +42,21 @@
           <li>Conhecimentos gerais <strong>5</strong></li>
           <li>Fisioterapia <strong>10</strong></li>
         </ul>
+        <details class="edital-details">
+          <summary>Conteúdo programático (referência do edital)</summary>
+          <div class="edital-details__body">
+            <p class="edital-details__note">
+              Cada questão pode exibir <strong>Tema (edital)</strong> durante a prova, para você cruzar com o que cobram em Português, Lógica, Informática, Gerais e Fisioterapia.
+            </p>
+            <ul class="edital-list">
+              <li><strong>Português:</strong> interpretação e tipos de texto; vocabulário; figuras de sintaxe e de linguagem; operadores sequenciais e referenciais; coesão e coerência; classes de palavras e formação; verbos (tempos/modos/vozes); concordância e regência; crase; colocação pronominal; oração e período; acentuação, ortografia, pontuação; variação linguística.</li>
+              <li><strong>Raciocínio lógico:</strong> proposições, conectivos, equivalência, implicação, argumentos e tabelas; conjuntos (pertinência, inclusão, operações, universo, vazio, partes); operações numéricas; decimais e valor absoluto; primos, MDC/MMC; verdades e mentiras; sequências; combinatória e probabilidade.</li>
+              <li><strong>Informática:</strong> backup (tipos, mídias, contingência); Windows 10 (janelas, arquivos, pastas, extensões, Explorer, configurações básicas); Word, Excel e PowerPoint (2016+); internet, e-mail, navegadores; redes e protocolos; hardware/software; segurança da informação; redes sociais.</li>
+              <li><strong>Conhecimentos gerais:</strong> atualidade (últimos anos); Brasil, Estado e Município; cidadania; símbolos; economia, ecologia, política, saúde, cultura etc.; acompanhamento de veículos indicados no edital e portais da prefeitura.</li>
+              <li><strong>Fisioterapia:</strong> função/disfunção de tecidos e sistemas; anatomia funcional e palpação; semiologia; fisiopatologia (respiratória, cardiovascular, neuro, articular, envelhecimento); cinesiologia/cinesioterapia; epidemiologia, bioética, saúde coletiva; recursos em ambulatório; SBLV; condutas por patologia; prevenção; oxigenoterapia; órteses/próteses/TAT; auxílios à locomoção; pé diabético; ética e deontologia.</li>
+            </ul>
+          </div>
+        </details>
         <button type="button" class="btn btn--primary btn--lg" id="btnStart">Iniciar prova</button>
       </section>
 
@@ -54,6 +69,7 @@
 
         <article class="question-card">
           <p class="question-text" id="questionText"></p>
+          <p class="question-topic" id="questionTopic" hidden aria-live="polite"></p>
           <div class="options" id="optionsRoot" role="group" aria-label="Alternativas"></div>
         </article>
 

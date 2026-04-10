@@ -1,13 +1,14 @@
 /**
  * Parte 2 — questões 11–40.
- * Distribuição típica de editais municipais / IBGP: Lógica 10, Informática 5, Gerais 5, Fisioterapia 10.
- * Temas alinhados a cobranças recorrentes em FGV e VUNESP em cargos de saúde (simulação, não cópia de provas).
+ * Distribuição típica: Lógica 10, Informática 5, Gerais 5, Fisioterapia 10.
+ * Cada item pode trazer `topic` para cruzar com editais amplos (conjuntos, backup, SBLV, ética, etc.).
  */
 (function () {
   var q = [
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Lógica de ordenação e enunciados verbais",
       text: "Em uma fila, Ana está à frente de Bruno; Carla está atrás de Bruno; Daniel está entre Ana e Bruno. Quem está na frente de todos?",
       options: {
         A: "Bruno",
@@ -29,6 +30,7 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Quantificadores e diagramas (todo / algum)",
       text: "Se todo fisioterapeuta da equipe é plantonista e alguns plantonistas não são motoristas, então:",
       options: {
         A: "todo fisioterapeuta é motorista.",
@@ -50,6 +52,7 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Conectivos e leis de De Morgan",
       text: "A negação lógica de “O paciente melhora E a dor diminui” é:",
       options: {
         A: "O paciente não melhora E a dor não diminui.",
@@ -70,6 +73,7 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Progressão aritmética (PA)",
       text: "Em uma progressão aritmética, o 1º termo é 3 e a razão é 4. O 10º termo vale:",
       options: { A: "36", B: "39", C: "40", D: "43" },
       correct: "B",
@@ -85,6 +89,7 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Porcentagem e base de cálculo",
       text: "Um medicamento perde 20% de seu volume por evaporação. Para voltar ao volume original, sobre o que restou deve-se acrescentar aproximadamente:",
       options: { A: "20%", B: "25%", C: "30%", D: "40%" },
       correct: "B",
@@ -101,6 +106,7 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Problemas com tabelas e capacidade finita",
       text: "Em um hospital, há 6 pacientes e 4 leitos disponíveis na enfermaria A. Se cada paciente ocupar exatamente um leito, qual o número mínimo de pacientes que deve ser alocado obrigatoriamente na enfermaria B para que todos fiquem acomodados? (Suponha que não haja outras enfermarias.)",
       options: {
         A: "0",
@@ -122,6 +128,7 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Análise combinatória (combinação)",
       text: "Uma equipe de 4 fisioterapeutas (Ana, Bia, Carlos, Davi) deve escalar 2 para um plantão. Quantas duplas distintas podem ser formadas?",
       options: { A: "6", B: "8", C: "12", D: "24" },
       correct: "A",
@@ -138,27 +145,29 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
-      text: "Considere: P = “O protocolo foi atualizado”; Q = “A equipe foi treinada”. A proposição ¬(P ∧ Q) é logicamente equivalente a:",
+      topic: "Conjuntos — interseção e elementos",
+      text: "Sejam A = {1, 2, 3, 4} e B = {3, 4, 5, 6}, subconjuntos de ℕ para esta questão. O conjunto **A ∩ B** é:",
       options: {
-        A: "¬P ∧ ¬Q",
-        B: "¬P ∨ ¬Q",
-        C: "P ∨ Q",
-        D: "P ∧ ¬Q",
+        A: "{1, 2, 5, 6}",
+        B: "{3, 4}",
+        C: "{1, 2, 3, 4, 5, 6}",
+        D: "∅",
       },
       correct: "B",
       explanation:
-        "Leis de De Morgan: a negação da conjunção é a disjunção das negações — ¬(P∧Q) ≡ ¬P∨¬Q.",
+        "Interseção reúne elementos que pertencem a **ambos** os conjuntos: 3 e 4.",
       whyWrong: {
-        A: "Equivale a ¬(P∨Q), não a ¬(P∧Q).",
-        C: "Não é equivalente à negação do E.",
-        D: "Forma assimétrica sem equivalência geral.",
+        A: "Mistura elementos que não estão nos dois conjuntos ao mesmo tempo.",
+        C: "Seria A ∪ B (união), não interseção.",
+        D: "Há elementos comuns.",
       },
       miniAula:
-        "Memorize De Morgan para provas objetivas e tabelas-verdade.",
+        "∪ = união (ou); ∩ = interseção (e); A − B = elementos de A que não estão em B. Desenhe diagramas de Venn.",
     },
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
+      topic: "Regra de três e proporcionalidade",
       text: "Uma máquina produz 120 ataduras em 4 horas, trabalhando 5 dias por semana. Em quantas horas ela produz 180 ataduras, mantendo a mesma taxa horária?",
       options: { A: "4 h", B: "5 h", C: "6 h", D: "7,5 h" },
       correct: "C",
@@ -175,22 +184,24 @@
     {
       block: "logica",
       blockLabel: "Raciocínio lógico",
-      text: "Em uma PG finita, o 1º termo é 2 e a razão é 3. O 4º termo vale:",
-      options: { A: "18", B: "27", C: "54", D: "81" },
+      topic: "MDC — máximo divisor comum",
+      text: "Um estoque tem **72** ataduras e **48** rolos de esparadrapo. Queremos montar o **maior número possível** de **kits idênticos**, cada kit com a **mesma quantidade** de ataduras e a **mesma quantidade** de esparadrapo, **esgotando** os dois materiais sem sobra. Quantos kits serão formados?",
+      options: { A: "6", B: "12", C: "24", D: "36" },
       correct: "C",
       explanation:
-        "aₙ = a₁·r^(n−1). a₄ = 2·3³ = 2·27 = 54.",
+        "O maior número de grupos iguais é o MDC(72, 48) = 24 (cada kit: 72÷24 = 3 ataduras e 48÷24 = 2 rolos).",
       whyWrong: {
-        A: "Confunde com soma ou expoente incorreto.",
-        B: "Seria 3³ sem o fator inicial 2 no termo correto da PG.",
-        D: "Equivale a 3⁴ ou erro de posição.",
+        A: "Divisor comum, mas não o **máximo**.",
+        B: "Também divide, porém não é o maior possível.",
+        D: "Não é o MDC de 72 e 48.",
       },
       miniAula:
-        "PG: termo geral e soma da PG finita; diferencie de PA.",
+        "MDC: maior número que divide dois naturais. MMC: menor múltiplo comum — útil para ciclos e encontros.",
     },
     {
       block: "informatica",
       blockLabel: "Informática",
+      topic: "Segurança da informação e continuidade",
       text: "Para evitar infecção por ransomware em um computador da secretaria, a medida mais abrangente entre as opções é:",
       options: {
         A: "desativar o antivírus para ganhar desempenho.",
@@ -212,6 +223,7 @@
     {
       block: "informatica",
       blockLabel: "Informática",
+      topic: "Microsoft Excel — funções básicas",
       text: "Em planilha estilo Excel, a célula A1=10, B1=20. A fórmula =MÉDIA(A1:B1) retorna:",
       options: { A: "10", B: "15", C: "20", D: "30" },
       correct: "B",
@@ -227,27 +239,29 @@
     {
       block: "informatica",
       blockLabel: "Informática",
-      text: "A extensão .pdf indica, em geral, documento:",
+      topic: "Sistemas de backup — tipos e estratégia",
+      text: "Em política de **backup** corporativo, o **backup incremental**, em relação ao **backup completo (full)**, costuma:",
       options: {
-        A: "somente editável no Word.",
-        B: "formato portátil com layout fixo, comum em editais.",
-        C: "executável de sistema.",
-        D: "planilha nativa.",
+        A: "copiar sempre 100% dos dados do servidor, ignorando o que mudou.",
+        B: "registrar apenas o que **mudou** desde o último backup de referência (full ou incremental anterior), reduzindo tempo e espaço.",
+        C: "substituir a necessidade de qualquer backup completo.",
+        D: "apagar automaticamente os arquivos originais após a cópia.",
       },
       correct: "B",
       explanation:
-        "PDF (Portable Document Format) preserva layout; editais e provas costumam usar.",
+        "Incremental grava alterações desde a referência; full copia tudo. Na prática combina-se full + incrementais/diferenciais e testes de restauração.",
       whyWrong: {
-        A: "Word usa .docx.",
-        C: "Executáveis são .exe etc.",
-        D: "Planilhas: .xlsx, .ods.",
+        A: "Descreve política full, não incremental.",
+        C: "Na vida real ainda se exige full periódico para base confiável.",
+        D: "Backup não deve ser sinônimo de exclusão dos originais.",
       },
       miniAula:
-        "Formatos: docx, xlsx, pdf, csv — diferenças de uso.",
+        "Full, incremental, diferencial; mídias (fita, disco, nuvem); plano de contingência e RTO/RPO — temas típicos de edital.",
     },
     {
       block: "informatica",
       blockLabel: "Informática",
+      topic: "Internet — protocolos e navegação segura",
       text: "O protocolo HTTPS difere do HTTP principalmente por:",
       options: {
         A: "ser mais lento e sem criptografia.",
@@ -269,6 +283,7 @@
     {
       block: "informatica",
       blockLabel: "Informática",
+      topic: "Ameaças, ataques e engenharia social",
       text: "“Phishing” é:",
       options: {
         A: "backup em nuvem.",
@@ -290,6 +305,7 @@
     {
       block: "gerais",
       blockLabel: "Conhecimentos gerais",
+      topic: "SUS e níveis de prevenção (saúde pública)",
       text: "No Brasil, a vacinação contra sarampo no calendário infantil do SUS exemplifica principalmente qual nível de prevenção?",
       options: {
         A: "primária.",
@@ -311,6 +327,7 @@
     {
       block: "gerais",
       blockLabel: "Conhecimentos gerais",
+      topic: "Constituição Federal — organização do Estado",
       text: "A separação dos Poderes Executivo, Legislativo e Judiciário, no plano federal, está prevista na Constituição Federal de 1988 em:",
       options: {
         A: "art. 1º, único.",
@@ -331,22 +348,29 @@
     {
       block: "gerais",
       blockLabel: "Conhecimentos gerais",
-      text: "Qual organismo internacional é ligado às Nações Unidas e tem papel central na coordenação de respostas a pandemias e alertas sanitários globais?",
-      options: { A: "OMC", B: "FMI", C: "OMS", D: "OTAN" },
-      correct: "C",
+      topic: "Redes sociais, mídia e leitura crítica",
+      text: "No contexto de **campanhas de saúde** e **informação pública**, sobre **redes sociais** é mais adequado afirmar que:",
+      options: {
+        A: "conteúdos virais são, por definição, equivalentes a evidência científica consolidada.",
+        B: "velocidade de propagação e **algoritmos de recomendação** podem ampliar **desinformação**, exigindo checagem de fontes oficiais.",
+        C: "órgãos públicos não devem utilizá-las para divulgação de serviços.",
+        D: "o anonimato garante, por si só, credibilidade técnica.",
+      },
+      correct: "B",
       explanation:
-        "Organização Mundial da Saúde (OMS) é agência da ONU para saúde.",
+        "Redes potencializam alcance, mas também risco de boatos; políticas públicas costumam combinar canais digitais com fontes verificáveis.",
       whyWrong: {
-        A: "OMC — comércio.",
-        B: "FMI — finanças.",
-        D: "OTAN — aliança militar.",
+        A: "Viralização não valida método científico.",
+        C: "Muitas secretarias usam redes com critérios de comunicação.",
+        D: "Anonimato não confere autoridade técnica.",
       },
       miniAula:
-        "Sistema ONU: OMS, UNICEF, UNESCO — saiba distinguir missões.",
+        "Edital costuma citar redes: vantagens (alcance, participação) e riscos (privacidade, fake news, dependência de plataforma).",
     },
     {
       block: "gerais",
       blockLabel: "Conhecimentos gerais",
+      topic: "Atualidades — meio ambiente e ciência",
       text: "O aquecimento global, no consenso científico majoritário, associa-se principalmente ao aumento de gases-estufa na atmosfera, destacando-se:",
       options: {
         A: "oxigênio (O₂).",
@@ -368,6 +392,7 @@
     {
       block: "gerais",
       blockLabel: "Conhecimentos gerais",
+      topic: "Cidadania e direitos humanos",
       text: "A Convenção da ONU sobre os Direitos das Pessoas com Deficiência, incorporada ao ordenamento brasileiro, reforça o modelo:",
       options: {
         A: "médico-assistencial exclusivo.",
@@ -389,6 +414,7 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Neurologia + prevenção de lesões (pele / pressão)",
       text: "(Cenário típico de UBS / Atenção Primária municipal.) Paciente pós-AVC com hemiparesia à direita e déficit de sensibilidade superficial homolateral. Na conduta fisioterapêutica, priorizam-se inspeção de pele e educação para prevenção de:",
       options: {
         A: "tendinite do manguito rotador assintomática sem alteração de sensibilidade.",
@@ -410,6 +436,7 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Semiologia e avaliação traumato-ortopédica",
       text: "Em LBA com irradiação em topografia de nervo ciático baixo (S1), um teste clínico frequentemente citado é:",
       options: {
         A: "Phalen.",
@@ -431,6 +458,7 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Fisioterapia respiratória / reabilitação pulmonar",
       text: "Idoso com DPOC (enfisema predominante), dispneia aos esforços leves. Parâmetro central para prescrição de treino aeróbio em estável é:",
       options: {
         A: "apenas frequência cardíaca máxima teórica sem monitorar dispneia.",
@@ -452,27 +480,29 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
-      text: "Síndrome do impacto do ombro, fase dolorosa aguda. Conduta fisioterapêutica mais adequada INICIALMENTE inclui:",
+      topic: "Código de ética e deontologia (COFFITO)",
+      text: "Quanto ao **exercício profissional** do fisioterapeuta, assinale a alternativa que descreve conduta **vedada** ou **incompatível** com princípios éticos habituais:",
       options: {
-        A: "fortes alongamentos em abdução máxima com carga.",
-        B: "repouso relativo, modulação da dor, exercícios dentro da arco indolor e progresses graduais.",
-        C: "cirurgia imediata como única opção.",
-        D: "imobilização rígida por 6 meses.",
+        A: "Preservar sigilo sobre dados clínicos obtidos em razão do exercício profissional.",
+        B: "Realizar procedimentos para os quais **não possui habilitação legal/técnica** adequada, sem supervisão ou competência reconhecida, apenas porque o paciente pediu.",
+        C: "Manter atualização científica e técnica compatível com a evolução da profissão.",
+        D: "Respeitar a autonomia e a dignidade do paciente no planejamento da conduta.",
       },
       correct: "B",
       explanation:
-        "Manejo conservador começa por controle de dor, anti-inflamatório (médico), exercícios submáximos e educação.",
+        "A profissão exige atuar dentro das competências legais e técnicas; atender pedido do paciente não autoriza extrapolar o que é permitido ao profissional.",
       whyWrong: {
-        A: "Piora irritação tendínea no agudo.",
-        C: "Cirurgia não é primeira linha na maioria dos casos agudos.",
-        D: "Imobilização prolongada prejudica colágeno e mobilidade.",
+        A: "Sigilo é dever ético.",
+        C: "Atualização é dever típico de código de ética.",
+        D: "Autonomia e dignidade são eixos bioéticos centrais.",
       },
       miniAula:
-        "Fases de Snyder/Neer ou abordagem clínica: controle de dor → restabelecimento arco → força escapular.",
+        "Revise o Código de Ética do Fisioterapeuta: propaganda, equipe multiprofissional, sigilo, pesquisa, limites de atuação.",
     },
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Traumato-ortopedia — marcha e progressão de carga",
       text: "Paciente com fratura de tíbia em consolidação, liberado para carga parcial. Prioridade para marcha segura inclui:",
       options: {
         A: "eliminar totalmente o uso de auxílio mesmo com dor.",
@@ -494,6 +524,7 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Neurologia — doença neuromuscular e disfagia",
       text: "Em ELA com fraqueza bulbar progressiva, equipe multiprofissional deve atentar prioritariamente para risco de:",
       options: {
         A: "hipertrofia muscular generalizada.",
@@ -515,6 +546,7 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Saúde da mulher — exercício na gestação",
       text: "Gestante sem contraindicação médica, segundo diretrizes gerais de atividade física na gravidez, o exercício aeróbio moderado:",
       options: {
         A: "é sempre proibido.",
@@ -536,6 +568,7 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
+      topic: "Pediatria — paralisia cerebral e marcha",
       text: "Criança com PCI (paralisia cerebral infantil) espástica diparesia. Objetivo comum de intervenção na marcha inclui:",
       options: {
         A: "aumentar espasticidade com imobilização prolongada.",
@@ -557,44 +590,46 @@
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
-      text: "Paciente pós-operatório imediato de cirurgia bariátrica. Fisioterapia respiratória precauções incluem:",
+      topic: "Suporte básico de vida (SBLV / BLS)",
+      text: "Em **adulto** em ambiente **seguro**, **inconsciente** e **sem respiração normal** (ausente ou apenas gasps agônicos), a sequência inicial de **Suporte Básico de Vida** mais alinhada ao treinamento usual para leigos e profissionais de saúde é:",
       options: {
-        A: "incentivar tosse vigorosa sem suporte abdominal no 1º dia se houver dor intensa sem orientação.",
-        B: "expansão pulmonar, mobilização precoce e proteção de feridas conforme equipe cirúrgica.",
-        C: "repouso absoluto na cama por 14 dias sem mobilizar.",
-        D: "hiperventilação voluntária prolongada sem monitorização.",
+        A: "administrar líquidos por via oral após abrir vias aéreas.",
+        B: "acionar ajuda (ex.: SAMU) e iniciar **compressões torácicas** de alta qualidade; ventilações de resgate conforme capacitação e diretriz vigente.",
+        C: "aguardar recuperação espontânea sem acionar serviço de emergência.",
+        D: "imobilizar em prancha rígida antes de qualquer avaliação de consciência ou respiração.",
       },
       correct: "B",
       explanation:
-        "Previne complicações pulmonares e tromboembólicas; respeitar dor, incisões e protocolo da cirurgia.",
+        "Prioriza circulação e oxigenação cerebral: RCP precoce com compressões; integração com DEA quando disponível segue protocolos atualizados.",
       whyWrong: {
-        A: "Pode comprometer conforto e ferida sem adaptação.",
-        C: "Imobilização prolongada aumenta risco.",
-        D: "Risco de distúrbios gasométricos.",
+        A: "Risco de aspiração; não substitui RCP em PCR.",
+        C: "Atraso mortal; acionar ajuda é prioritário.",
+        D: "Imobilização não é o primeiro passo na avaliação de consciência/respiração em BLS.",
       },
       miniAula:
-        "Cirurgia abdominal alta: espirômetro de incentivo, deambulação, prevenção de atelectasia.",
+        "Cadeia de sobrevivência: reconhecer PCR, acionar ajuda, RCP, DEA, suporte avançado. Revise algoritmo adulto da sua diretriz (AHA/ERC/BR).",
     },
     {
       block: "fisioterapia",
       blockLabel: "Fisioterapia",
-      text: "Linfedema secundário pós-câncer de mama. Componente da terapia complexa descongestiva (TCD) é:",
+      topic: "Pé diabético — prevenção e educação",
+      text: "Na **prevenção de úlcera plantar** em pessoa com **diabetes mellitus**, a conduta mais alinhada às recomendações habituais de atenção ao pé inclui:",
       options: {
-        A: "retirar a pele ao sol sem proteção por horas.",
-        B: "drenagem linfática manual, bandagens de compressão multicamadas, exercícios e cuidados com pele.",
-        C: "imobilizar o braço indefinidamente.",
-        D: "aplicar calor profundo local sem avaliação em fase aguda inflamatória.",
+        A: "incentivar caminhada descalça em casa para “fortalecer” a sensibilidade.",
+        B: "**inspeção diária** da pele, calçado adequado, higiene e **controle glicêmico** integrado à equipe de saúde.",
+        C: "aplicação rotineira de calor local intenso para melhorar circulação.",
+        D: "evitar qualquer mobilidade para não gerar calos.",
       },
       correct: "B",
       explanation:
-        "TCD integra MLD, bandagem, exercício, higiene cutânea e, na fase de manutenção, mangas.",
+        "Programas de cuidado ao pé diabético enfatizam autoexame, calçado, podologia quando indicada e controle metabólico.",
       whyWrong: {
-        A: "Risco de queimadura e piora inflamatória.",
-        C: "Contraproducente para bombeamento muscular.",
-        D: "Calor em fase aguda pode ser contraindicado.",
+        A: "Descalço aumenta risco de trauma e queimaduras térmicas.",
+        C: "Calor pode causar lesão em neuropatia.",
+        D: "Imobilidade excessiva não é estratégia de prevenção.",
       },
       miniAula:
-        "Estadiamento (ISL), cellulite/erisipela como urgência, diferença edema venoso vs. linfático.",
+        "Risco de úlcera: neuropatia, deformidade, vasculopatia, histórico de úlcera/amputação — use protocolo local da APS e encaminhe quando necessário.",
     },
   ];
   window.PROVA_QUESTIONS = (window.PROVA_QUESTIONS || []).concat(q);

@@ -125,6 +125,16 @@
     $("qIndex").textContent =
       "Questão " + (state.index + 1) + " de " + state.order.length;
     $("questionText").innerHTML = q.text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    var topicEl = $("questionTopic");
+    if (topicEl) {
+      if (q.topic) {
+        topicEl.hidden = false;
+        topicEl.textContent = "Tema (edital): " + q.topic;
+      } else {
+        topicEl.hidden = true;
+        topicEl.textContent = "";
+      }
+    }
 
     var root = $("optionsRoot");
     root.innerHTML = "";
@@ -305,15 +315,15 @@
 
     var improveTips = {
       portugues:
-        "Foque gramática para concursos municipais: regência, concordância, pontuação e leitura de editais/portarias.",
+        "Alinhe ao edital: interpretação, coesão e coerência, classes de palavras, regência, concordância, crase, colocação pronominal, período e pontuação.",
       logica:
-        "Treine o pacote típico de banca: diagramas lógicos, De Morgan, regra de três, PA/PG e combinatória básica.",
+        "Proposições, De Morgan, conjuntos (união/interseção/complemento), operações numéricas, MDC/MMC, sequências, combinatória e tabelas-verdade.",
       informatica:
-        "Refaça planilhas (funções SOMA/MÉDIA/SE), segurança (phishing, backup), HTTPS e LGPD no setor público.",
+        "Windows 10 (arquivos/pastas), Word/Excel/PowerPoint, backup (full/incremental), redes/HTTPS, hardware/software e segurança da informação.",
       gerais:
-        "Priorize CF/88 (Poderes, saúde), SUS, OMS/ONU e temas de meio ambiente e direitos humanos cobrados em prefeituras.",
+        "Atualidade (mídia nacional), Brasil/Estado/Município, cidadania, símbolos, SUS/CF básica e temas transversais (meio ambiente, saúde, direitos).",
       fisioterapia:
-        "Alterne teoria de APS/SUS com casos de neuro, ortopedia, cardio, mulher/criança e documentação — padrão edital fisioterapeuta.",
+        "Anatomia funcional, semiologia, fisiopatologia, técnicas por área (neuro/orto/cardio/pedi/gineco), SBLV, oxigenoterapia, órteses, pé diabético e ética COFFITO.",
     };
 
     var improveBox = $("improveSummary");
@@ -431,11 +441,16 @@
     plan.appendChild(p1);
 
     var map = {
-      portugues: "Gramática (regência, concordância, pontuação) + interpretação de editais.",
-      logica: "Proposições, conjuntos, combinatória, porcentagem, PA/PG e tabelas-verdade.",
-      gerais: "Atualidades em saúde, CF básica, meio ambiente e direitos humanos.",
-      informatica: "LGPD, segurança digital, Excel e internet.",
-      fisioterapia: "Neuro, ortopedia, cardiorespiratório, saúde da mulher/criança e ética clínica.",
+      portugues:
+        "Interpretação, figuras, sintaxe, coesão, classes de palavras, verbos, concordância, regência, crase, pronome, período, acentuação, ortografia e pontuação.",
+      logica:
+        "Lógica proposicional, conjuntos, operações numéricas, sequências, MDC/MMC, combinatória e probabilidade introdutória.",
+      gerais:
+        "Atualidades, Brasil/Estado/Município, cidadania, símbolos, SUS/CF básica e veículos de notícia do edital.",
+      informatica:
+        "Backup e contingência, Windows, Word/Excel/PowerPoint, internet, redes, hardware/software e segurança da informação.",
+      fisioterapia:
+        "Avaliação e conduta por área, SBLV, oxigenoterapia, órteses, pé diabético, APS e ética profissional.",
     };
 
     weakSorted.slice(0, 3).forEach(function (w) {
